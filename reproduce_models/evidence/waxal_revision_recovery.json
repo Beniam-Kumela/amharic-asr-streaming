@@ -1,0 +1,53 @@
+{
+  "source": "badrex/waxalNLP-ethiopic-final",
+  "revision": "c5a79482dd2a204fce90f51a349d0c2c81170a4d",
+  "revision_url": "https://huggingface.co/datasets/badrex/waxalNLP-ethiopic-final/tree/c5a79482dd2a204fce90f51a349d0c2c81170a4d",
+  "method": "retrospective reconstruction from user-reported original cluster and Hub command output",
+  "hub_main_history_newest_first": [
+    {
+      "commit": "c5a79482dd2a204fce90f51a349d0c2c81170a4d",
+      "created_at_utc": "2026-02-12T18:53:23Z",
+      "title": "Upload dataset (part 00002-of-00003)"
+    },
+    {
+      "commit": "cdcf9a464d0ceb330c6d5d9dcc6fe27405b70fc6",
+      "created_at_utc": "2026-02-12T18:53:21Z",
+      "title": "Upload dataset (part 00001-of-00003)"
+    },
+    {
+      "commit": "bb53e3696550e9808120a80d9e6c81771d96a3bc",
+      "created_at_utc": "2026-02-12T18:53:20Z",
+      "title": "Upload dataset (part 00000-of-00003)"
+    },
+    {
+      "commit": "aa65b4565574864b6fe03962af1833cc30c905d9",
+      "created_at_utc": "2026-02-12T18:25:07Z",
+      "title": "initial commit"
+    }
+  ],
+  "cache": {
+    "snapshot_commits_observed": [
+      "c5a79482dd2a204fce90f51a349d0c2c81170a4d"
+    ],
+    "snapshot_directory_mtime_local": "2026-11-26 12:20 (cluster ls output)",
+    "refs_directory_present": false
+  },
+  "preparation": {
+    "loader": "datasets.load_dataset",
+    "streaming": true,
+    "default_revision": "main",
+    "source_default": "badrex/waxalNLP-ethiopic-final"
+  },
+  "manifest_mtime": {
+    "train.jsonl": "2026-11-26T16:17:07.654111590-05:00",
+    "validation.jsonl": "2026-11-26T16:32:55.566147402-05:00",
+    "test.jsonl": "2026-11-26T16:39:32.651352014-05:00"
+  },
+  "manifest_sha256_observed": {
+    "train.jsonl": "2246e7ce78c019cb0c6acf7d6bf8d517522cb71c303007973290dd38325b8282",
+    "validation.jsonl": "aeeac95602358df48adf3eb6e06ab9d2ee4f1841c2d24b0fa0c3b9f99d0662f9",
+    "test.jsonl": "6bfc69ee77097dd19c508e938b498e57dabed088542ac1396b16a8711c2b9382"
+  },
+  "all_manifest_hashes_match_archive": true,
+  "limitations": "No original per-request revision log or full raw-audio checksum inventory was recovered. Matching manifest hashes establish manifest identity, not byte-for-byte audio identity. Fresh preparation must be audited before claiming exact reproduction."
+}

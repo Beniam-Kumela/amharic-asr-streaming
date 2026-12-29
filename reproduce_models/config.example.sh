@@ -9,5 +9,5 @@ export UNIFIED_ROOT="${UNIFIED_ROOT:-$W2V_WORK/unified_stream_v1}"
 export GPU_PARTITION="${GPU_PARTITION:-}"
 export UNIFIED_CPU_PARTITION="${UNIFIED_CPU_PARTITION:-ou_cheme}"
 export GPU_TYPE="${GPU_TYPE:-h200}"
-# Set immutable historical revision if recovered, or explicitly choose a fresh one.
-export DATA_REVISION="${DATA_REVISION:-}"
+# Recovered historical WAXAL revision; override only for a separately documented reproduction.
+export DATA_REVISION="${DATA_REVISION:-c5a79482dd2a204fce90f51a349d0c2c81170a4d}"

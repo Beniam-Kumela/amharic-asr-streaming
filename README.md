@@ -63,7 +63,7 @@ cp config.example.sh config.local.sh
 bash setup.sh mac  # or: bash setup.sh cluster
 ```
 
-See the [model guide](reproduce_models/README.md) for dataset preparation, calibration, distributed training and native benchmarks. The selected training checkpoint was step 21,500. The historical WAXAL revision is unresolved; archived manifest hashes are supplied for exact split verification.
+See the [model guide](reproduce_models/README.md) for dataset preparation, calibration, distributed training and native benchmarks. The selected training checkpoint was step 21,500. The historical WAXAL revision was reconstructed as [`c5a79482dd2a204fce90f51a349d0c2c81170a4d`](https://huggingface.co/datasets/badrex/waxalNLP-ethiopic-final/tree/c5a79482dd2a204fce90f51a349d0c2c81170a4d); the [provenance record](reproduce_models/evidence/waxal_revision_recovery.json) and archived manifest hashes support split verification.
 
 ## Pretrained models
 
