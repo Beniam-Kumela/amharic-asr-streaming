@@ -4,7 +4,7 @@ Beniam Kumela · 2026
 
 ## Research Resources
 
-- Research paper: *From Offline to Streaming Amharic ASR* (2026).
+- [Research paper (PDF)](paper.pdf).
 - [Pretrained streaming models (PyTorch and MLX)](https://huggingface.co/beniam1/amharic-asr-303m-streaming).
 - [Companion compression study](https://github.com/Beniam-Kumela/amharic-asr-compression) (starting 303M checkpoint).
 
