@@ -24,4 +24,4 @@ assert len(rows)==1189 and max(abs(float(x['total_loss'])-float(x['streaming_ctc
 for variant,files in json.loads((r/'reproduce_models/evidence/source_hashes_from_runs.json').read_text()).items():
     for n,h in files.items():assert hashlib.sha256((r/'reproduce_models/source'/n).read_bytes()).hexdigest()==h,(variant,n)
 print(f'PASS: {len(py)} Python files; shell syntax, retained gate hashes, CMVN and training objective verified')
-print('NOT VERIFIED: native training/inference, dataset revision, licensing (Figure 3 numerical reconciliation is a separate evidence check)')
+print('NOT VERIFIED: native training/inference, dataset revision (Figure 3 numerical reconciliation is a separate evidence check)')

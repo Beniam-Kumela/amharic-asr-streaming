@@ -84,4 +84,4 @@ The streaming-adapted PyTorch checkpoint and four MLX deployment variants are av
 
 Original contributions follow the companion repository's CC BY-SA 4.0 policy. Third-party materials retain their upstream terms; see [NOTICE.md](NOTICE.md). See the [upstream license inventory](LICENSES/README.md) for source-specific terms and attribution.
 
-**Reproducibility:** see the [verification record](reproduce_models/evidence/RELEASE_CHECKLIST.md) for completed numerical checks, dataset provenance limitations and remaining rights and native reproduction checks.
+**Reproducibility:** see the [verification record](reproduce_models/evidence/RELEASE_CHECKLIST.md) for completed numerical checks, dataset provenance limitations and native reproduction checks.
