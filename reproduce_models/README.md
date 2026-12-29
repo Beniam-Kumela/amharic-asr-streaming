@@ -6,7 +6,7 @@ All commands in this guide assume the working directory is `reproduce_models/`. 
 
 Copy `config.example.sh` to `config.local.sh`, edit for your site and `source config.local.sh`. `setup.sh mac` or `setup.sh cluster` identifies the captured package snapshot. `--install` attempts installation in a new local `.venv`; snapshots are not guaranteed portable or identical to the historical training environment (install appropriate CUDA PyTorch wheels and use an Apple Silicon Python for MLX). Check package versions and run native tests before training or benchmarking.
 
-Restore the starting PyTorch model with `architecture.json`, `weights.pt`, processor and tokenizer files in `models/pruned303m/`; the adapted checkpoint goes in `models/unified303m/`. Exact inference identities are checked by `mac_stream_bench/bench.py`. CMVN512 is supplied in `models/cmvn512.json`.
+Restore the starting PyTorch model with `architecture.json`, `weights.pt`, processor and tokenizer files in `models/pruned303m/`; the adapted checkpoint goes in `models/unified303m/`. The [model repository](https://huggingface.co/beniam1/amharic-asr-303m-streaming) provides the adapted weights; the [original checkpoint](https://huggingface.co/beniam1/amharic-asr-303m) provides the starting weights. Exact inference identities are checked by `mac_stream_bench/bench.py`. CMVN512 is supplied in `models/cmvn512.json`.
 
 Historical WAXAL manifest hashes are in `evidence/dataset_manifest_sha256.json`. Exact historical Hub revision is not recovered. Use historical manifests/audio if available; otherwise explicitly pin an immutable dataset revision in a new data directory, using the original preparation implementation or companion's resumable loader. The following is a fresh preparation, not a proven exact historical match:
 
@@ -38,7 +38,7 @@ RUN=unified_dynamic GPUS=4 ACCUM=4 EPOCHS=10 CHUNKS=16,32,64,128 LEFTS=200,400,-
 
 ## Native CPU/MLX benchmarks (Apple Silicon)
 
-Use a matching Mac environment and restore model and data paths as described above. The following commands are for a *new* reproduction, not the existing running buffered evaluation.
+Use a matching Mac environment and restore model and data paths as described above. The following commands reproduce the archived evaluation in a new run directory.
 
 ```sh
 export ROOT="$PWD"
@@ -68,7 +68,9 @@ The complete launcher adds two real-paced variants absent in the historical wrap
 
 ## TTFT scaling
 
-See [TTFT protocol](README_TTFT.md). Use identical duration grid 1,2,3,4,5,6,8,10,20,30 s, 10 seeded repeats, 5 warmups, 40 ms packets, fast replay, no memory samples; omit 1 s from final plot because it may not emit. Record exact cohort provenance. CPU and MLX runners must use the same validated model and paired starting recordings. ```sh
+See [TTFT protocol](README_TTFT.md). Use identical duration grid 1,2,3,4,5,6,8,10,20,30 s, 10 seeded repeats, 5 warmups, 40 ms packets, fast replay, no memory samples; omit 1 s from final plot because it may not emit. Record exact cohort provenance. CPU and MLX runners must use the same validated model and paired starting recordings.
+
+```sh
 DUR=1,2,3,4,5,6,8,10,20,30
 "$PY" mac_stream_bench/bench.py latency --root "$ROOT" --gate "$RUN/gate_trained" --out "$RUN/ttft_cpu" --modes offline,cached --chunks 1280 --lefts 2000 --durations "$DUR" --repeats 10 --warmup 5 --packet-ms 40 --pace fast --no-memory-samples
 "$PY" mac_stream_bench/ttft_mlx.py --root "$ROOT" --gate "$RUN/gate_trained" --mlx-gate "$RUN/mlx_fp32_gate" --out "$RUN/ttft_mlx" --durations "$DUR" --repeats 10 --warmup 5
@@ -78,4 +80,4 @@ Use `latency`, not `scaling`: the original runner truncates to exact durations i
 
 ## QA and evidence
 
-From this directory `python3 audit_repo.py` checks static syntax, retained source hashes, CMVN identity and training loss reconstruction. Native tests remain beside their corresponding implementation to preserve imports. See `mac_stream_bench/test_*.py`; run with the matching Mac environment and original validated model where required. Static checks do not establish numerical parity or end-to-end hardware correctness. `evidence/` contains original aggregate per-run records and final reports (obsolete earlier final report removed). The release checklist records unresolved items.
+From this directory `python3 audit_repo.py` checks static syntax, retained source hashes, CMVN identity and training loss reconstruction. Native tests remain beside their corresponding implementation to preserve imports. See `mac_stream_bench/test_*.py`; run with the matching Mac environment and original validated model where required. Static checks do not establish numerical parity or end-to-end hardware correctness. `evidence/` contains original aggregate per-run records and final reports (obsolete earlier final report removed). The [verification record](evidence/RELEASE_CHECKLIST.md) describes the archived results and reproducibility limitations.

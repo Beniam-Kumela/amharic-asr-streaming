@@ -6,4 +6,4 @@ The two modes reuse bench.run_audio with identical fast replay, 40-ms packets, g
 
 Run from project root using the model guide. Verify existing parity paths refer to the same validated run. A fresh output directory is required. The plot script accepts the CPU and MLX summary CSVs and refuses unmatched or incomplete factorial designs. It does not assert identical underlying audio identities from CSV alone; the raw JSONL files preserve recording IDs. The seeded selection follows the original CPU runner. A native offline gate failure must be investigated, not bypassed.
 
-Tested here: Python compilation, synthetic bridge wiring unit test, and plot generation from all 200 supplied CPU rows. No Apple Silicon/real checkpoint access here, so native numerical parity and MLX measurements remain unverified until the local run.
+Archived CPU and MLX timing summaries are included in `evidence/ttft_scaling_20261229_093501/`; matched plotting inputs are in `../reproduce_figures/data/`. New native reproductions must pass the numerical gates described above.

@@ -4,8 +4,8 @@ Beniam Kumela · 2026
 
 ## Research Resources
 
-- Research paper (PDF): pending final manuscript.
-- Pretrained streaming models: pending Hugging Face release.
+- Research paper: *From Offline to Streaming Amharic ASR* (2026).
+- [Pretrained streaming models (PyTorch and MLX)](https://huggingface.co/beniam1/amharic-asr-303m-streaming).
 - [Companion compression study](https://github.com/Beniam-Kumela/amharic-asr-compression) (starting 303M checkpoint).
 
 ![Graphical abstract](assets/toc_graphic.png)
@@ -67,7 +67,7 @@ See the [model guide](reproduce_models/README.md) for dataset preparation, calib
 
 ## Pretrained models
 
-The streaming-adapted PyTorch checkpoint and MLX deployment variants will be released separately. The original 303M starting checkpoint is described in the companion compression study.
+The streaming-adapted PyTorch checkpoint and four MLX deployment variants are available in the [model repository](https://huggingface.co/beniam1/amharic-asr-303m-streaming). The original 303M starting checkpoint is described in the companion compression study.
 
 ## Citation
 
@@ -82,6 +82,6 @@ The streaming-adapted PyTorch checkpoint and MLX deployment variants will be rel
 
 ## Licensing
 
-Original contributions follow the companion repository's CC BY-SA 4.0 policy. Third-party materials retain their upstream terms; see [NOTICE.md](NOTICE.md). Final rights and notice review is required before public release.
+Original contributions follow the companion repository's CC BY-SA 4.0 policy. Third-party materials retain their upstream terms; see [NOTICE.md](NOTICE.md). See the [upstream license inventory](LICENSES/README.md) for source-specific terms and attribution.
 
-**Pre-release:** see [release checklist](reproduce_models/evidence/RELEASE_CHECKLIST.md). The repository is not ready to publish until the remaining licensing and release checks are resolved.
+**Reproducibility:** see the [verification record](reproduce_models/evidence/RELEASE_CHECKLIST.md) for completed numerical checks, dataset provenance limitations and remaining rights and native reproduction checks.

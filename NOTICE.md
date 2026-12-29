@@ -1,9 +1,9 @@
-# License scope and upstream acknowledgments
+# Attribution and license scope
 
 Copyright (c) 2026 Beniam Kumela, for original contributions only.
 
-Original research code, plotting tools, aggregate numerical results, figures and documentation follow the companion repository's CC BY-SA 4.0 policy (see `LICENSE`). Third-party material and dependencies retain their original licenses and notices; no third-party material is relicensed. Model binaries are not included.
+Original research code, plotting tools, aggregate results, figures and documentation are licensed under CC BY-SA 4.0 (see [LICENSE](LICENSE)). Third-party materials retain their original licenses and notices; no third-party material is relicensed.
 
-Upstream sources: [W2v-BERT 2.0](https://huggingface.co/facebook/w2v-bert-2.0) (Meta; MIT per companion notice), [Ethio-ASR-amharic](https://huggingface.co/badrex/Ethio-ASR-amharic) (Ethio-ASR Team; CC BY 4.0 per companion notice), [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) (Amharic ASR contribution by Digital Umuganda; CC BY-SA 4.0 per companion notice), and the [compression study](https://github.com/Beniam-Kumela/amharic-asr-compression). Training used the `badrex/waxalNLP-ethiopic-final` dataset mirror; exact historical revision remains unresolved. No audio, raw transcript, raw prediction or model weights are redistributed here. Verify license terms for actual incorporated upstream files and author/institutional rights before public release.
+This work builds on W2v-BERT 2.0 (Meta), Ethio-ASR Amharic (Ethio-ASR Team), the WAXAL Amharic ASR corpus (Digital Umuganda and WAXAL contributors), and the [companion compression study](https://github.com/Beniam-Kumela/amharic-asr-compression). The [upstream license inventory](LICENSES/README.md) identifies the original sources and their declared terms.
 
-`LICENSES/README.md` records the outstanding upstream-text review. Separately installed dependencies retain their own licenses.
+This repository distributes research code and aggregate evidence, not model weights, dataset audio, raw transcripts or per-utterance predictions. Model weights are distributed separately through the [model repository](https://huggingface.co/beniam1/amharic-asr-303m-streaming). The historical dataset revision is documented as a reproducibility limitation. Applicable upstream copyright notices and redistribution rights remain subject to review.

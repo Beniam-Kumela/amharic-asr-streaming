@@ -4,5 +4,6 @@ title: "From Offline to Streaming Amharic ASR"
 authors:
   - family-names: Kumela
     given-names: Beniam
-version: "0.1.0-pre-release"
 type: software
+
+repository-code: "https://github.com/Beniam-Kumela/amharic-asr-streaming"
