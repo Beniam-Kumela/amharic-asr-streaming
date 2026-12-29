@@ -1,0 +1,2 @@
+variant,mode,chunk_ms,left_ms,count,audio_hours,frontend,weight_bytes,cache_bytes,wer,cer,normalized_wer,normalized_cer
+int8,cached,1280,2000,3420,16.241000000000035,global_cmvn,385537334,6270976,34.87382215964475,12.411567662666142,30.041035800198102,11.312701546709365

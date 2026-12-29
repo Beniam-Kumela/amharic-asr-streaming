@@ -1,0 +1,2 @@
+precision,chunk_ms,left_ms,count,weight_bytes,cache_bytes,wer,cer,normalized_wer,normalized_cer
+int8,1280,2000,400,385537334,6270976,30.202613141450485,9.789211112592113,24.866970733561384,8.494223614646563

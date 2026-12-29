@@ -1,0 +1,71 @@
+{
+  "step": 21500,
+  "score": 22.812143671607753,
+  "metrics": {
+    "(0, -1)": {
+      "chunk_frames": 0,
+      "left_frames": -1,
+      "frontend": "utterance_cmvn",
+      "normalized_wer": 19.77385024705435,
+      "normalized_cer": 7.006070099862933,
+      "wer": 25.061541374739633,
+      "cer": 8.17068758687663,
+      "compute_decode_rtf": 0.00272314265723396,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(16, 200)": {
+      "chunk_frames": 16,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 30.6442417331813,
+      "normalized_cer": 10.389661249265714,
+      "wer": 35.85495171369059,
+      "cer": 11.653369385151475,
+      "compute_decode_rtf": 0.0018268737240159558,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(32, 200)": {
+      "chunk_frames": 32,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 26.206765488407452,
+      "normalized_cer": 9.036616408850596,
+      "wer": 31.717477750426053,
+      "cer": 10.349029837957232,
+      "compute_decode_rtf": 0.0018802835227750875,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(64, 200)": {
+      "chunk_frames": 64,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 24.021284682630178,
+      "normalized_cer": 8.271000587429018,
+      "wer": 29.501988259799276,
+      "cer": 9.562617818991946,
+      "compute_decode_rtf": 0.001840179929759039,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(128, 200)": {
+      "chunk_frames": 128,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 22.529456480425694,
+      "normalized_cer": 7.867632661053456,
+      "wer": 28.043931073660293,
+      "cer": 9.143705847630292,
+      "compute_decode_rtf": 0.0019226167759464194,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    }
+  }
+}

@@ -1,0 +1,2 @@
+precision,policy,group,keep_fp16,int8_regex,chunk_ms,left_ms,count,weight_bytes,cache_bytes,wer,cer,normalized_wer,normalized_cer
+int4,pointwise,32,,,1280,2000,400,209073462,6270976,30.66654042794925,10.029133423462879,25.332573166096537,8.760524769923634

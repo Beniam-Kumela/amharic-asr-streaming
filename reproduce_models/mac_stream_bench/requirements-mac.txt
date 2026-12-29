@@ -1,0 +1,14 @@
+# Native macOS reference environment; omit Linux/CUDA wheels and local wheel paths.
+# Python 3.10 or 3.11 ARM64. Existing matching environment may be reused.
+torch==2.4.1
+transformers==4.51.3
+numpy==1.26.4
+scipy==1.14.1
+soundfile==0.12.1
+jiwer==3.1.0
+safetensors==0.5.3
+tokenizers==0.21.4
+huggingface-hub==0.31.4
+sentencepiece==0.2.3
+matplotlib==3.9.4
+psutil==6.1.1

@@ -1,0 +1,2 @@
+precision,policy,group,keep_fp16,int8_regex,chunk_ms,left_ms,count,weight_bytes,cache_bytes,wer,cer,normalized_wer,normalized_cer
+int4,denseconv,32,,,1280,2000,400,191771958,6270976,30.66654042794925,10.03103756878725,25.34207525655644,8.762482866653613

@@ -1,0 +1,2 @@
+precision,chunk_ms,left_ms,count,weight_bytes,cache_bytes,wer,cer,normalized_wer,normalized_cer
+fp32,1280,2000,400,1212213868,12541952,30.202613141450485,9.787306967267742,24.857468643101484,8.490307421186607

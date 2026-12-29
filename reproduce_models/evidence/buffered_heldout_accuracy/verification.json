@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "count": 3420,
+  "variant": "cpu-buffered",
+  "chunk_ms": 1280,
+  "left_ms": 2000,
+  "packet_ms": 40,
+  "test_manifest_sha256": "6bfc69ee77097dd19c508e938b498e57dabed088542ac1396b16a8711c2b9382",
+  "weights_sha256": "acb91617a57b348102f796a885da75928fe94edfd9487555f2f0c167267102ec",
+  "stats_sha256": "a69783a814a66c46ddf59f99fb57c0d91b53c0a3aca3eaa6fca3cca6c047212b",
+  "reference_sha256": "a3f55b0dca1ecb3e482b3c4d3b499a284d29cf1993edfb3f94353cad41286efe",
+  "evaluator_sha256": "c09eb09a4b99d2b9dde45cf22210814af755887f019f6a55cc34a579f8199c02",
+  "summary_sha256": "36a2afda4c11f8019e3abf84199ed2d0cb5cd8806056551c721d7411c30a1bb0"
+}

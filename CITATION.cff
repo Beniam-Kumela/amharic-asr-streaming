@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this repository."
+title: "From Offline to Streaming Amharic ASR"
+authors:
+  - family-names: Kumela
+    given-names: Beniam
+version: "0.1.0-pre-release"
+type: software

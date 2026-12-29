@@ -1,0 +1,14 @@
+huggingface-hub==0.31.4
+jiwer==3.1.0
+matplotlib==3.9.4
+numpy==1.26.4
+protobuf==7.37.0
+psutil==6.1.1
+safetensors==0.5.3
+scipy==1.14.1
+sentencepiece==0.2.3
+soundfile==0.12.1
+tokenizers==0.21.4
+torch==2.4.1
+tqdm==4.70.1
+transformers==4.51.3

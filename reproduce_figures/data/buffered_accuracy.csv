@@ -1,0 +1,2 @@
+variant,mode,chunk_ms,left_ms,count,audio_hours,frontend,weight_bytes,test_manifest_sha256,wer,cer,normalized_wer,normalized_cer
+cpu-buffered,buffered,1280,2000,3420,16.241000000000035,global_cmvn,1212213868,6bfc69ee77097dd19c508e938b498e57dabed088542ac1396b16a8711c2b9382,37.44286797357305,13.158951162316251,32.364946501072154,11.953153461093896

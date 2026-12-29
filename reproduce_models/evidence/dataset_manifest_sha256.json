@@ -1,0 +1,9 @@
+{
+  "source": "badrex/waxalNLP-ethiopic-final",
+  "historical_revision": null,
+  "manifests": {
+    "train.jsonl": "2246e7ce78c019cb0c6acf7d6bf8d517522cb71c303007973290dd38325b8282",
+    "validation.jsonl": "aeeac95602358df48adf3eb6e06ab9d2ee4f1841c2d24b0fa0c3b9f99d0662f9",
+    "test.jsonl": "6bfc69ee77097dd19c508e938b498e57dabed088542ac1396b16a8711c2b9382"
+  }
+}

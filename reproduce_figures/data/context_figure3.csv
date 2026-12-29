@@ -1,0 +1,9 @@
+history_s,chunk_s,nwer_pct,status,source
+4,0.32,30.64,verified,context_cluster/val_0021500.json (rounded to 2 decimals)
+4,0.64,26.21,verified,context_cluster/val_0021500.json (rounded to 2 decimals)
+4,1.28,24.02,verified,context_cluster/val_0021500.json (rounded to 2 decimals)
+4,2.56,22.53,verified,context_cluster/val_0021500.json (rounded to 2 decimals)
+2,0.64,27.803,verified,context_confirmed.csv (rounded to 3 decimals)
+2,1.28,24.857,verified,context_confirmed.csv (rounded to 3 decimals)
+2,2.56,22.7,verified,context_confirmed.csv (rounded to 3 decimals)
+offline,,19.77,verified,context_cluster/val_0021500.json (rounded to 2 decimals)

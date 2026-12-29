@@ -1,0 +1,2 @@
+model,device,split,mode,chunk_ms,left_ms,frontend,utterances,audio_hours,compute_decode_rtf,prep_compute_decode_rtf,cache_bytes_max,sampled_rss_bytes_max,wer,cer,normalized_wer,normalized_cer
+unified303m,cpu,validation,masked,1280,2000,global_cmvn,400,1.9285600000000007,0.052334988180300336,0.0529941857665442,0,3502424064,30.202613141450485,9.787306967267742,24.857468643101484,8.490307421186607

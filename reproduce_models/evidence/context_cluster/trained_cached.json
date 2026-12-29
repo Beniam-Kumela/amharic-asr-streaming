@@ -1,0 +1,75 @@
+{
+  "metrics": {
+    "(0, -1)": {
+      "chunk_frames": 0,
+      "left_frames": -1,
+      "frontend": "utterance_cmvn",
+      "normalized_wer": 19.77385024705435,
+      "normalized_cer": 7.006070099862933,
+      "wer": 25.061541374739633,
+      "cer": 8.17068758687663,
+      "compute_decode_rtf": 0.09459999852179077,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(0, -2)": {
+      "chunk_frames": 0,
+      "left_frames": -2,
+      "frontend": "global_cmvn",
+      "normalized_wer": 19.792854427974156,
+      "normalized_cer": 7.0608968083023305,
+      "wer": 25.146752508994506,
+      "cer": 8.231620237256507,
+      "compute_decode_rtf": 0.09340535160087009,
+      "cache_bytes_max": 0,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(16, 200)": {
+      "chunk_frames": 16,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 30.6442417331813,
+      "normalized_cer": 10.389661249265714,
+      "wer": 35.85495171369059,
+      "cer": 11.653369385151475,
+      "compute_decode_rtf": 0.2935936598308821,
+      "cache_bytes_max": 22986752,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(32, 200)": {
+      "chunk_frames": 32,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 26.206765488407452,
+      "normalized_cer": 9.036616408850596,
+      "wer": 31.717477750426053,
+      "cer": 10.349029837957232,
+      "compute_decode_rtf": 0.16207954445835968,
+      "cache_bytes_max": 22986752,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    },
+    "(64, 200)": {
+      "chunk_frames": 64,
+      "left_frames": 200,
+      "frontend": "global_cmvn",
+      "normalized_wer": 24.021284682630178,
+      "normalized_cer": 8.271000587429018,
+      "wer": 29.501988259799276,
+      "cer": 9.562617818991946,
+      "compute_decode_rtf": 0.12264852040960193,
+      "cache_bytes_max": 22986752,
+      "utterances": 400,
+      "audio_hours": 1.9285600000000007
+    }
+  },
+  "cached": true,
+  "model": "runs/unified_dynamic/best",
+  "split": "validation",
+  "manifest_sha256": "aeeac95602358df48adf3eb6e06ab9d2ee4f1841c2d24b0fa0c3b9f99d0662f9",
+  "stats_sha256": "a69783a814a66c46ddf59f99fb57c0d91b53c0a3aca3eaa6fca3cca6c047212b",
+  "timing": "precomputed features; forward+greedy decode; no real-time audio arrival"
+}
