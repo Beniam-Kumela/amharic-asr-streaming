@@ -7,3 +7,14 @@ authors:
 type: software
 
 repository-code: "https://github.com/Beniam-Kumela/amharic-asr-streaming"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kumela
+      given-names: Beniam
+  title: "From Offline to Streaming Amharic ASR"
+  journal: "Preprints.org"
+  year: 2026
+  month: 12
+  doi: "10.20944/preprints202612.3384.v1"
+  url: "https://doi.org/10.20944/preprints202612.3384.v1"

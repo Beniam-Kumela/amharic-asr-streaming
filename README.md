@@ -4,7 +4,7 @@ Beniam Kumela · 2026
 
 ## Research Resources
 
-- [Research paper (PDF)](paper.pdf).
+- [Research paper (preprint)](https://doi.org/10.20944/preprints202612.3384.v1).
 - [Pretrained streaming models (PyTorch and MLX)](https://huggingface.co/beniam1/amharic-asr-303m-streaming).
 - [Companion compression study](https://github.com/Beniam-Kumela/amharic-asr-compression) (starting 303M checkpoint).
 
@@ -72,11 +72,15 @@ The streaming-adapted PyTorch checkpoint and four MLX deployment variants are av
 ## Citation
 
 ```bibtex
-@misc{kumela2026streamingamharicasr,
+@article{kumela2026streamingamharicasr,
   author = {Kumela, Beniam},
   title = {From Offline to Streaming Amharic ASR},
+  journal = {Preprints.org},
   year = {2026},
-  note = {Research reproducibility repository}
+  month = {dec},
+  doi = {10.20944/preprints202612.3384.v1},
+  url = {https://doi.org/10.20944/preprints202612.3384.v1},
+  note = {Preprint, not peer-reviewed}
 }
 ```
 
